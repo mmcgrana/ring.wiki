@@ -15,6 +15,7 @@
 
 ## Middleware
 
+* [ring.middleware.logger](https://github.com/pjlegato/ring.middleware.logger): Log each request using Log4J
 * [ring-basic-authentication](https://github.com/remvee/ring-basic-authentication): Middleware for enforcing basic auth
 * [ring-json-params](https://github.com/mmcgrana/ring-json-params): Middleware for parsing JSON into params
 * [ring-gzip-middleware](https://github.com/mikejs/ring-gzip-middleware): Middleware for gzip'ing response bodies
