@@ -42,8 +42,13 @@ If you're using an integrated environment, like Emacs with SLIME, you may want t
 
 The [ring-serve][3] library provides a function to make this easy to do. First, add ring-serve as a development dependency to your `project.clj` file:
 
+for leiningen 1.x users you add ring-serve to the development dependencies like this
 ```clojure
 :dev-dependencies [[ring-serve "0.1.1"]]
+```
+for leiningen 2.x users you have to add the dependencies of the :dev [profile](https://github.com/technomancy/leiningen/blob/master/doc/PROFILES.md) like this
+```clojure
+:profiles {:dev {:dependencies [[ring-serve "0.1.2"]]}}
 ```
 
 Then download and install the dependency with the following shell command:
